@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es-419"><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+	<meta charset="UTF-8">
+	<link rel="icon" href="/G3W UNS - verificacion_certificados_files/favicon.ico">
+		    	
+	
+
+
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+<title>G3W UNS - verificacion_certificados</title>
+
+	<script type="text/javascript" src="./G3W UNS - verificacion_certificados_files/guarani_mash.js.descarga" charset="iso-8859-1"></script><div id="uuidMachine"></div>
+   <script type="text/javascript" src="./G3W UNS - verificacion_certificados_files/jquery.ui.touch-punch.min.js.descarga" charset="iso-8859-1"></script>
+			<link type="text/css" href="guarani_mash.css" rel="stylesheet">
+					<link type="text/css" href="guarani_mash(1).css" rel="stylesheet">
+			
+
+<!--[if lt IE 9]>
+	<script type='text/javascript' src='/guarani3w/_comp/js/html5.js'></script>
+<![endif]-->
+
+	 
+	
+<script type="text/javascript">
+var kernel_config = {
+	widget_count: 1,
+	// Stalls js load until all widgets have loaded css and rendered its content
+	stall_js: false,
+	log: true,
+	alias: '/guarani3w',
+	pretty_urls: true,
+	op_default: 'acceso',
+	op_actual: 'cert_verificacion',
+	historia_activa: false,
+		es_produccion: false
+};
+var url_cambio_perfil = "";
+var url_cambio_carrera = "";
+
+</script>
+
+
+    <link href="./G3W UNS - verificacion_certificados_files/default.css" rel="stylesheet" class="lazyload" charset="utf-8"><script src="./G3W UNS - verificacion_certificados_files/pagelet_verificacion.js.descarga" class="lazyload" charset="utf-8"></script></head>
+    
+    <body style="zoom: 1;">
+		<div id="_msg_placeholder" style="display:none;" class="alert" role="alert"></div>
+        <a class="acchide" href="https://g3w.uns.edu.ar/guarani3w/cert_verificacion/?v=b25dbf7e6e33b3703d3d122c050393e35502r423" id="saltar_cppal">Saltar al contenido principal</a>
+<div class="brand-nav">
+	<div class="container">
+		<div class="row-fluid">
+			<div class="span3">
+				<a class="brand" href="https://g3w.uns.edu.ar/guarani3w/acceso">
+               <h1>
+                  <img style="height: 2.5em;" alt="SIU Guaraní - Sistema de Gestión Academica" src="logo-transparente_UNS.png">
+               </h1>
+            </a>
+            			</div>
+
+			<div class="span9">
+						</div>
+		</div>
+	</div>
+</div>
+
+	<div class="navbar main-nav">
+		<div class="navbar-inner" style="display: none;">
+			<div class="container tb-fix-ancho-fijo">
+				<div role="navigation">
+					<ul id="js-nav" class="nav">
+					<li>
+                  <a class="brand" href="index.html">
+                  <img alt="SIU Guaraní - Inicio" src="logo-transparente_UNS.png"></a>
+					</li>
+																		<li id="acceso" class="js-menuitem-root ">
+								<a href="index.html">Acceso</a>
+							</li>
+																								<li id="mesas_publica" class="js-menuitem-root ">
+								<a href="https://g3w.uns.edu.ar/guarani3w/mesas_publica">Mesas de Examen</a>
+							</li>
+																								<li id="comisiones_publica" class="js-menuitem-root ">
+								<a href="https://g3w.uns.edu.ar/guarani3w/comisiones_publica">Comisiones de Cursado</a>
+							</li>
+																</ul>
+
+									</div><!--/.nav-collapse -->
+			</div><!-- container-fluid -->
+		</div><!-- navbar-inner -->
+	</div><!-- navbar -->
+		<div id="loading_top" style="background: none; border: none; top: 0px; left: 672px; display: none;">
+         <img src="./G3W UNS - verificacion_certificados_files/cargando.gif" alt="cargando...">
+      </div>
+      <div id="loading" style="display: none;"></div>
+		<div id="kernel_contenido" role="main" class="container">
+								<div class="titulo_operacion row-fluid">
+		<div class="span12">
+		   <h2>Verificaci&oacute;n en L&iacute;nea de Certificaciones </h2>
+	   
+		</div>
+	</div>
+
+	<div id="layout_una_columna" class="row-fluid">
+		<div id="columna_1" class="span12">
+		    <div id="verificacion" class="pagelet" style="display: block; clear: both;">
+				<div id="mensaje_verificacion" class="alert alert-info">
+					<h3>
+						<span class="negrita">Certificado a verificar: b25dbf7e6e33b3703d3d122c050393e35502r423</span>
+					</h3>
+				</div>
+				<form method="post" id="js-form-verificacion" >
+					<button type="button" class="btn btn-info pull-right" id="boton" onclick="mostrar();">Verificar</button>
+					<br>
+					<div class="control-group">
+						<h4>Transcriba el texto de la imagen</h4>
+						<div class="centrado" style="display: inline-block;">
+							<div class="centrado margen_id_3 flotar_izquierda">
+							<img src="captcha.png" id="id_imagen" alt="Captcha">
+							<!-- aca linkea la imagen que te mande-->
+						</div>
+						<div class="izquierda margen_id_3 flotar_izquierda">
+							<a href="index.html" id="id_nueva_magen" class="negrita">Nueva imagen</a>
+							<br>
+							<input type="text" name="captcha" id="captcha" value="" size="32" maxlength="32">
+						</div>
+					</div>
+				</div>
+			</form>
+			<div id="mensaje" role="alert" class="alert alert-error hide font-mensaje">
+
+			</div>
+			<div id="tabla" class="hide well centrado margen_aa_10" style="display:none">
+				<strong><h3>Datos de la Certificaci&oacute;n</h3></strong>
+				<table id="id_tablaDetalle" class="table table-bordered table-condensed centrado">
+					<tbody>
+						<tr class="filaDetalle">
+						<td class="celdaDetalleNombre">Tipo de Certificado</td>
+						<td class="celdaDetalleValor">Certificado de Alumno Regular</td>
+					</tr><tr class="filaDetalle">
+						<td class="celdaDetalleNombre">Fecha de Emisi&oacute;n</td>
+						<td class="celdaDetalleValor">	27/03/2026 14:08:43 </td>
+					</tr>
+						<tr class="filaDetalle">
+							<td class="celdaDetalleNombre">Legajo</td>
+							<td class="celdaDetalleValor">154721</td>
+						</tr>
+						<tr class="filaDetalle">
+							<td class="celdaDetalleNombre">Apellido y Nombres</td>
+							<td class="celdaDetalleValor">CARRILLO ZARALLO, GABRIEL NAIM</td>
+						</tr>
+							<tr class="filaDetalle">
+								<td class="celdaDetalleNombre">Tipo y Nro. de Documento</td>
+								<td class="celdaDetalleValor">DNI - 48581180</td>
+							</tr>
+							<tr class="filaDetalle">
+								<td class="celdaDetalleNombre">Carreras en condici&oacute;n de <br>
+									alumno regular</td>
+									<td class="celdaDetalleValor">(2052)LICENCIATURA EN CIENCIAS DE LA COMPUTACIÓN</td>
+								</tr><!-- Apartado para Analitico -->
+							</tbody>
+						</table>
+					</div>
+					<div id="file" class="hide" style="display: none;">
+					</div>
+				</div>
+		</div>
+	</div>
+	<script>
+        function mostrar(){
+            document.getElementById('tabla').style.display = 'block';
+        }
+    </script>
+			
+					</div>
+        
+        <footer>
+    <div class="container">
+	<div class="row">
+	    <div class="span6">
+		<div id="copyleft">
+
+		</div>
+	    </div>
+	    <div class="span6">
+		<div id="copyright">
+
+		</div>
+	    </div>
+	</div>
+    </div>
+</footer>    
+
+</body></html>
